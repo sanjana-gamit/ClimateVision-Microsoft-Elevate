@@ -5,3 +5,7 @@ azure-storage-blob
 python-dotenv
 streamlit
 plotly
+ultralytics
+opencv-python
+numpy
+azure-cosmos
