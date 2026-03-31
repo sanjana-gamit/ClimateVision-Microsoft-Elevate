@@ -1,0 +1,20 @@
+name: ClimateVision CI
+
+on: [push]
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Train Models
+        run: |
+          python src/train_global.py
+          python src/train_delhi.py
+          python src/anomaly_detection.py

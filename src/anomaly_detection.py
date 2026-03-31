@@ -14,4 +14,4 @@ df["Risk_Alert"] = model.fit_predict(df[risk_cols])
 
 df.to_csv("data/high_risk_zones.csv", index=False)
 
-print("⚠ Risk zones saved")
+print("Risk zones saved")

@@ -18,4 +18,4 @@ model.fit(X, y)
 
 joblib.dump(model, "models/global_temp_model.pkl")
 
-print("✅ Global model trained")
+print("Global model trained")

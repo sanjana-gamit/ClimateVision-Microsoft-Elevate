@@ -21,4 +21,4 @@ model.fit(X, y)
 
 joblib.dump(model, "models/delhi_temp_model.pkl")
 
-print("✅ Delhi model trained")
+print("Delhi model trained")
