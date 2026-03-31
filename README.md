@@ -2,82 +2,102 @@
 ### 🚀 Azure-Powered AI Climate Intelligence Platform  
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![Azure](https://img.shields.io/badge/Microsoft-Azure-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
-![Scikit-learn](https://img.shields.io/badge/ML-Scikit--learn-orange)
-![Status](https://img.shields.io/badge/Status-Microsoft%20Elevate-success)
+![Streamlit](https://img.shields.io/badge/Streamlit-Enterprise-red)
+![ML](https://img.shields.io/badge/ML-Climate%20Forecasting-orange)
+![Status](https://img.shields.io/badge/Status-MS%20Elevate-success)
 
 ---
 
 ## 📌 Project Overview
-**ClimateVision 360** is an enterprise-grade **AI + Azure climate intelligence platform** developed as part of the **Microsoft Elevate Capstone Project**.
+**ClimateVision 360** is an enterprise-grade **AI + Azure climate intelligence platform** developed for the **Microsoft Elevate Capstone Project**.
 
-The platform predicts **global temperature trends**, performs **Delhi regional climate forecasting**, detects **climate risk anomalies**, and provides **interactive executive dashboards** with **future 2050 simulations**.
+The platform combines:
+- 🌍 Global climate temperature prediction
+- 🌡 Regional Delhi forecasting
+- ⚠ Climate anomaly detection
+- 🔮 2050 digital twin simulation
+- 🤖 Azure climate copilot
+- 📊 Executive dashboards
+- ☁ Azure deployment pipeline
+- 🔔 automated climate alerts
 
-This solution combines:
-- 🌍 Climate data engineering
-- 🤖 Machine learning & forecasting
-- ⚠ Risk intelligence
-- 📊 Streamlit + Power BI dashboards
-- ☁ Microsoft Azure cloud integration
-- 🔔 automated alerts
+The project follows a **modular enterprise software architecture** using `src/` utilities, model pipelines, dashboards, and Azure-ready deployment scripts.
 
 ---
 
-## ✨ Key Features
-- 🌍 **Global Climate AI Predictor**
-- 🌡 **Regional Delhi Forecasting**
-- ⚠ **AI Risk Anomaly Engine**
+## ✨ Enterprise Features
+- 🌍 **Global AI Climate Predictor**
+- 🌡 **Delhi Regional Forecasting**
+- ⚠ **Isolation Forest Risk Detection**
 - 📊 **Interactive Executive Dashboard**
-- 🔮 **2050 Future Climate Simulation**
-- 🤖 **Azure AI Copilot**
-- 📉 **Explainable AI (SHAP)**
-- 🚨 **Risk Alert Center**
-- 📥 **Downloadable Reports**
-- ☁ **Azure ML Deployment Ready**
+- 🔮 **2050 Climate Simulation**
+- 🤖 **Azure Climate Copilot**
+- 📉 **Explainable AI Support**
+- 🚨 **Alert Center**
+- 📥 **Risk Report Export**
+- ☁ **Azure Blob + Functions Ready**
+- 🧩 **Reusable utils.py Architecture**
+- 🔄 **CI/CD with GitHub Actions**
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ Enterprise Architecture
 ```text
 Climate Datasets
       ↓
-Azure Blob Storage
+src/train_global.py
       ↓
-Azure ML Training
+src/train_delhi.py
       ↓
-Model Registry
+src/anomaly_detection.py
       ↓
-Azure Functions API
+models/*.pkl
       ↓
-Streamlit Dashboard / Power BI
+dashboard/app.py
       ↓
-Azure Logic Apps Alerts
+Azure Blob / Azure ML / Functions
+      ↓
+Power BI + Logic Apps
 ```
 
 ---
 
-## 📂 Project Structure
+## 📂 Updated Project Structure
 ```text
 ClimateVision360/
 │── data/
+│   ├── climate_change_dataset.csv
+│   ├── DailyDelhiClimateTrain.csv
+│   ├── DailyDelhiClimateTest.csv
+│   └── high_risk_zones.csv
+│
 │── models/
+│   ├── global_temp_model.pkl
+│   ├── delhi_temp_model.pkl
+│   └── metrics.json
+│
 │── dashboard/
 │   └── app.py
+│
 │── src/
+│   ├── utils.py
 │   ├── train_global.py
 │   ├── train_delhi.py
 │   ├── anomaly_detection.py
-│   └── utils.py
+│   ├── blob_upload.py
+│   ├── main_pipeline.py
+│   └── data_exploration.py
+│
 │── .github/workflows/
-│── README.md
 │── requirements.txt
+│── README.md
 ```
 
 ---
 
 ## 🧠 Tech Stack
-### ☁ Cloud
-- Microsoft Azure Blob Storage
+### ☁ Microsoft Azure
+- Azure Blob Storage
 - Azure Machine Learning
 - Azure Functions
 - Azure Logic Apps
@@ -86,9 +106,9 @@ ClimateVision360/
 - Scikit-learn
 - XGBoost
 - TensorFlow / LSTM
-- SHAP Explainable AI
+- SHAP
 
-### 📊 Visualization
+### 📊 Dashboard
 - Streamlit
 - Plotly
 - Power BI
@@ -104,66 +124,84 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Run the Dashboard
+## ▶️ Run Full Pipeline
+### 1️⃣ Train Global Model
+```bash
+python src/train_global.py
+```
+
+### 2️⃣ Train Delhi Forecast Model
+```bash
+python src/train_delhi.py
+```
+
+### 3️⃣ Run Risk Detection
+```bash
+python src/anomaly_detection.py
+```
+
+### 4️⃣ Run Dashboard
 ```bash
 streamlit run dashboard/app.py
 ```
 
 ---
 
-## 📊 Dashboard Preview
-> Add screenshots here after running dashboard
+## 🧩 Utility Layer (`utils.py`)
+The reusable utility module powers:
+- 📂 Config loading
+- 🤖 Safe model loading
+- ⚠ Climate risk scoring
+- 📊 Data validation
+- 🔮 Future simulation input generation
 
-### 🏠 Executive Summary
-![Dashboard Preview](images/dashboard_home.png)
+This improves **modularity, maintainability, and enterprise coding standards**.
 
-### 🌍 Global Predictor
-![Global Predictor](images/global_predictor.png)
+---
 
-### 🔮 2050 Simulation
-![Simulation](images/future_simulation.png)
+## 📊 Dashboard Modules
+- 📈 Executive KPI Dashboard
+- 🌍 Global AI Predictor
+- 🌡 Delhi Regional Analysis
+- ⚠ Risk Discovery Engine
+- 🤖 Azure Climate Copilot
+- 🔮 2050 Future Simulation
+- 🚨 Alert Center
+- 📥 Download Reports
 
 ---
 
 ## 📈 Model Performance
-| Model | Metric |
+| Model | Performance |
 |---|---|
-| Global Temperature Model | R² ≈ 90% |
+| Global Climate Predictor | R² ≈ 90% |
 | Delhi Forecast Model | R² ≈ 85% |
-| Anomaly Detection | Isolation Forest |
+| Risk Engine | Isolation Forest |
 
 ---
 
-## 🚀 Azure Deployment Pipeline
-- ☁ Azure Blob Storage → dataset storage
-- 🤖 Azure ML → training & registry
-- ⚡ Azure Functions → REST API
+## ☁ Azure Deployment Flow
+- 📦 Azure Blob → dataset storage
+- 🤖 Azure ML → model registry
+- ⚡ Azure Functions → prediction API
 - 📊 Power BI → live insights
-- 🔔 Logic Apps → automated alerts
+- 🔔 Logic Apps → climate alerts
 - 🔄 GitHub Actions → CI/CD
-
----
-
-## 🔮 Future Scope
-- 🌐 Satellite weather APIs
-- 🛰 Remote sensing integration
-- 🌱 Agriculture advisory
-- 📱 Mobile app dashboard
-- 🧠 Transformer-based forecasting
-- 🌍 Multi-country climate digital twin
 
 ---
 
 ## 💼 Resume Impact
 ### 🚀 Microsoft Elevate Capstone
-Developed an **Azure-powered AI climate intelligence platform** for forecasting, anomaly detection, and future climate simulations using **machine learning, Streamlit dashboards, and Microsoft Azure cloud services**.
+Developed an **enterprise-grade Azure climate intelligence platform** with **AI forecasting, anomaly detection, digital twin simulations, Streamlit dashboards, and modular software engineering architecture**.
 
 ---
 
 ## 👨‍💻 Author
 **Sanjana Gamit**  
-Computer Engineering | Microsoft Elevate Intern
+Computer Engineering | Microsoft Elevate Final Project  
+GitHub: https://github.com/sanjana-gamit  
+
 ---
 
-## ⭐ If you like this project
-Give it a ⭐ on GitHub and support the work!
+## ⭐ Support
+If this project helped you, give it a ⭐ on GitHub.
